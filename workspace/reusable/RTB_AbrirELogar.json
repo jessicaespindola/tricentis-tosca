@@ -1,0 +1,35 @@
+{
+  "name": "RTB_AbrirELogar",
+  "description": "Abre a loja e autentica com os dados da instância atual.",
+  "steps": [
+    {
+      "name": "Abrir Loja Aurora",
+      "module": "TBox | OpenUrl",
+      "values": [{ "attribute": "Url", "actionMode": "Input", "value": "{CP[BaseUrl]}" }]
+    },
+    {
+      "name": "Preencher login",
+      "module": "Login | Formulário",
+      "values": [
+        { "attribute": "Título", "actionMode": "Verify", "value": "Entrar na Loja Aurora" },
+        { "attribute": "Email", "actionMode": "Input", "value": "{XL[Email]}" },
+        { "attribute": "Senha", "actionMode": "Input", "value": "{XL[Senha]}" },
+        { "attribute": "Entrar", "actionMode": "Input", "value": "X" }
+      ]
+    },
+    {
+      "name": "Confirmar catálogo após login",
+      "module": "Catálogo | Lista de produtos",
+      "values": [
+        { "attribute": "Título", "actionMode": "WaitOn", "value": "Catálogo" }
+      ]
+    },
+    {
+      "name": "Confirmar usuário autenticado",
+      "module": "Header | Navegação",
+      "values": [
+        { "attribute": "Usuário", "actionMode": "Verify", "value": "{XL[Nome]}" }
+      ]
+    }
+  ]
+}

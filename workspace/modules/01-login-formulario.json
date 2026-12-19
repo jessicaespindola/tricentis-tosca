@@ -1,0 +1,38 @@
+{
+  "name": "Login | Formulário",
+  "businessType": "HtmlDocument",
+  "identifiers": [{ "type": "data-testid", "value": "page-login" }],
+  "attributes": [
+    {
+      "name": "Título",
+      "businessType": "Label",
+      "identifiers": [{ "type": "data-testid", "value": "login-title" }],
+      "defaultActionMode": "Verify"
+    },
+    {
+      "name": "Email",
+      "businessType": "TextBox",
+      "identifiers": [{ "type": "data-testid", "value": "login-email" }],
+      "defaultActionMode": "Input"
+    },
+    {
+      "name": "Senha",
+      "businessType": "TextBox",
+      "identifiers": [{ "type": "data-testid", "value": "login-password" }],
+      "defaultActionMode": "Input"
+    },
+    {
+      "name": "Entrar",
+      "businessType": "Button",
+      "identifiers": [{ "type": "data-testid", "value": "login-submit" }],
+      "defaultActionMode": "Input",
+      "defaultValue": "X"
+    },
+    {
+      "name": "Mensagem de erro",
+      "businessType": "Label",
+      "identifiers": [{ "type": "data-testid", "value": "login-error" }],
+      "defaultActionMode": "Verify"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "TC_Login_Valido",
+  "description": "Garante que uma conta válida entra no catálogo e consegue sair, voltando ao ponto de partida.",
+  "defaultInstance": {
+    "Email": "ana@loja.local",
+    "Senha": "Senha123",
+    "Nome": "Ana Souza"
+  },
+  "folders": {
+    "Precondition": [
+      {
+        "reuse": "RTB_AbrirELogar"
+      }
+    ],
+    "Process": [
+      {
+        "name": "Ver preço do caderno no catálogo",
+        "module": "Catálogo | Lista de produtos",
+        "values": [
+          { "attribute": "Preço Caderno A5", "actionMode": "Verify", "value": "R$ 24,90" }
+        ]
+      }
+    ],
+    "Postcondition": [
+      {
+        "reuse": "RTB_Sair"
+      }
+    ]
+  }
+}

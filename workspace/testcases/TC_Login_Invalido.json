@@ -1,0 +1,34 @@
+{
+  "name": "TC_Login_Invalido",
+  "description": "Garante que credenciais inválidas não autenticam e exibem a mensagem de erro.",
+  "folders": {
+    "Precondition": [
+      {
+        "name": "Abrir Loja Aurora",
+        "module": "TBox | OpenUrl",
+        "values": [{ "attribute": "Url", "actionMode": "Input", "value": "{CP[BaseUrl]}" }]
+      }
+    ],
+    "Process": [
+      {
+        "name": "Tentar login inválido",
+        "module": "Login | Formulário",
+        "values": [
+          { "attribute": "Email", "actionMode": "Input", "value": "ana@loja.local" },
+          { "attribute": "Senha", "actionMode": "Input", "value": "errada" },
+          { "attribute": "Entrar", "actionMode": "Input", "value": "X" },
+          { "attribute": "Mensagem de erro", "actionMode": "WaitOn", "value": "E-mail ou senha inválidos." }
+        ]
+      }
+    ],
+    "Postcondition": [
+      {
+        "name": "Permanecer na tela de login",
+        "module": "Login | Formulário",
+        "values": [
+          { "attribute": "Título", "actionMode": "Verify", "value": "Entrar na Loja Aurora" }
+        ]
+      }
+    ]
+  }
+}

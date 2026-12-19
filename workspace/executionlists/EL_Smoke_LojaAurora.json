@@ -1,0 +1,10 @@
+{
+  "name": "EL_Smoke_LojaAurora",
+  "description": "Lista de fumaça: login válido, login inválido, compra ponta a ponta e login orientado a dados.",
+  "entries": [
+    { "testCase": "TC_Login_Valido" },
+    { "testCase": "TC_Login_Invalido" },
+    { "testCase": "TC_Compra_Feliz" },
+    { "testCase": "TC_Login_DataDriven", "expandInstances": true }
+  ]
+}

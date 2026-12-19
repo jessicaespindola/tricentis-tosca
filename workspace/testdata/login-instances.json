@@ -1,0 +1,27 @@
+{
+  "name": "TD_Login",
+  "description": "Instâncias de TestCaseDesign para login válido e inválido.",
+  "instances": [
+    {
+      "Name": "Ana válida",
+      "Email": "ana@loja.local",
+      "Senha": "Senha123",
+      "Nome": "Ana Souza",
+      "Resultado": "sucesso"
+    },
+    {
+      "Name": "Bruno válido",
+      "Email": "bruno@loja.local",
+      "Senha": "Senha123",
+      "Nome": "Bruno Lima",
+      "Resultado": "sucesso"
+    },
+    {
+      "Name": "Senha inválida",
+      "Email": "ana@loja.local",
+      "Senha": "errada",
+      "Nome": "",
+      "Resultado": "erro"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "name": "Header | Navegação",
+  "businessType": "HtmlDocument",
+  "identifiers": [{ "type": "data-testid", "value": "header-nav" }],
+  "attributes": [
+    {
+      "name": "Catálogo",
+      "businessType": "Button",
+      "identifiers": [{ "type": "data-testid", "value": "nav-catalogo" }],
+      "defaultActionMode": "Input",
+      "defaultValue": "X"
+    },
+    {
+      "name": "Carrinho",
+      "businessType": "Button",
+      "identifiers": [{ "type": "data-testid", "value": "nav-carrinho" }],
+      "defaultActionMode": "Input",
+      "defaultValue": "X"
+    },
+    {
+      "name": "Quantidade no carrinho",
+      "businessType": "Label",
+      "identifiers": [{ "type": "data-testid", "value": "cart-count" }],
+      "defaultActionMode": "Verify"
+    },
+    {
+      "name": "Usuário",
+      "businessType": "Label",
+      "identifiers": [{ "type": "data-testid", "value": "nav-usuario" }],
+      "defaultActionMode": "Verify"
+    },
+    {
+      "name": "Sair",
+      "businessType": "Button",
+      "identifiers": [{ "type": "data-testid", "value": "nav-sair" }],
+      "defaultActionMode": "Input",
+      "defaultValue": "X"
+    }
+  ]
+}

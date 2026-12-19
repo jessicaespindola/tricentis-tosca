@@ -1,0 +1,38 @@
+{
+  "name": "Confirmação | Pedido",
+  "businessType": "HtmlDocument",
+  "identifiers": [{ "type": "data-testid", "value": "page-confirmacao" }],
+  "attributes": [
+    {
+      "name": "Mensagem",
+      "businessType": "Label",
+      "identifiers": [{ "type": "data-testid", "value": "order-success" }],
+      "defaultActionMode": "Verify"
+    },
+    {
+      "name": "Número do pedido",
+      "businessType": "Label",
+      "identifiers": [{ "type": "data-testid", "value": "order-id" }],
+      "defaultActionMode": "Buffer"
+    },
+    {
+      "name": "Cliente",
+      "businessType": "Label",
+      "identifiers": [{ "type": "data-testid", "value": "order-customer" }],
+      "defaultActionMode": "Verify"
+    },
+    {
+      "name": "Total",
+      "businessType": "Label",
+      "identifiers": [{ "type": "data-testid", "value": "order-total" }],
+      "defaultActionMode": "Verify"
+    },
+    {
+      "name": "Voltar ao catálogo",
+      "businessType": "Button",
+      "identifiers": [{ "type": "data-testid", "value": "order-voltar" }],
+      "defaultActionMode": "Input",
+      "defaultValue": "X"
+    }
+  ]
+}

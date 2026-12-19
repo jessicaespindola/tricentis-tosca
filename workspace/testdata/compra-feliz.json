@@ -1,0 +1,13 @@
+{
+  "name": "TD_CompraFeliz",
+  "instances": [
+    {
+      "Name": "Compra caderno",
+      "Email": "ana@loja.local",
+      "Senha": "Senha123",
+      "Nome": "Ana Souza",
+      "NomeEntrega": "Ana Souza",
+      "Endereco": "Rua das Palmeiras, 100"
+    }
+  ]
+}

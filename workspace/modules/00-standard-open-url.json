@@ -1,0 +1,12 @@
+{
+  "name": "TBox | OpenUrl",
+  "special": "OpenUrl",
+  "businessType": "StandardModule",
+  "attributes": [
+    {
+      "name": "Url",
+      "businessType": "TextBox",
+      "defaultActionMode": "Input"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "tricentis-tosca-lab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Laboratório de aprendizado de Tricentis Tosca: app demo + automação model-based visível.",
+  "type": "module",
+  "scripts": {
+    "start": "node engine/server.js",
+    "demo": "node engine/run-demo.js",
+    "test": "node engine/runner.js --headless",
+    "install-browser": "playwright install chromium"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "dependencies": {
+    "playwright": "^1.49.1"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "name": "Carrinho | Resumo",
+  "businessType": "HtmlDocument",
+  "identifiers": [{ "type": "data-testid", "value": "page-carrinho" }],
+  "attributes": [
+    {
+      "name": "Título",
+      "businessType": "Label",
+      "identifiers": [{ "type": "data-testid", "value": "cart-title" }],
+      "defaultActionMode": "Verify"
+    },
+    {
+      "name": "Quantidade Caderno A5",
+      "businessType": "Label",
+      "identifiers": [{ "type": "data-testid", "value": "cart-qty-caderno" }],
+      "defaultActionMode": "Verify"
+    },
+    {
+      "name": "Total",
+      "businessType": "Label",
+      "identifiers": [{ "type": "data-testid", "value": "cart-total" }],
+      "defaultActionMode": "Verify"
+    },
+    {
+      "name": "Carrinho vazio",
+      "businessType": "Label",
+      "identifiers": [{ "type": "data-testid", "value": "cart-empty" }],
+      "defaultActionMode": "Verify"
+    },
+    {
+      "name": "Finalizar compra",
+      "businessType": "Button",
+      "identifiers": [{ "type": "data-testid", "value": "cart-checkout" }],
+      "defaultActionMode": "Input",
+      "defaultValue": "X"
+    }
+  ]
+}

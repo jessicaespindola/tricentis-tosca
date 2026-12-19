@@ -1,0 +1,16 @@
+{
+  "name": "RTB_Sair",
+  "description": "Encerra a sessão e devolve a aplicação ao ponto de partida.",
+  "steps": [
+    {
+      "name": "Sair da loja",
+      "module": "Header | Navegação",
+      "values": [{ "attribute": "Sair", "actionMode": "Input", "value": "X" }]
+    },
+    {
+      "name": "Confirmar tela de login",
+      "module": "Login | Formulário",
+      "values": [{ "attribute": "Título", "actionMode": "WaitOn", "value": "Entrar na Loja Aurora" }]
+    }
+  ]
+}

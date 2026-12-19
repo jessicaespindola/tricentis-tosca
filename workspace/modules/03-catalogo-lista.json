@@ -1,0 +1,40 @@
+{
+  "name": "Catálogo | Lista de produtos",
+  "businessType": "HtmlDocument",
+  "identifiers": [{ "type": "data-testid", "value": "page-catalogo" }],
+  "attributes": [
+    {
+      "name": "Título",
+      "businessType": "Label",
+      "identifiers": [{ "type": "data-testid", "value": "catalog-title" }],
+      "defaultActionMode": "Verify"
+    },
+    {
+      "name": "Adicionar Caderno A5",
+      "businessType": "Button",
+      "identifiers": [{ "type": "data-testid", "value": "add-caderno" }],
+      "defaultActionMode": "Input",
+      "defaultValue": "X"
+    },
+    {
+      "name": "Adicionar Caneta Tinteiro",
+      "businessType": "Button",
+      "identifiers": [{ "type": "data-testid", "value": "add-caneta" }],
+      "defaultActionMode": "Input",
+      "defaultValue": "X"
+    },
+    {
+      "name": "Adicionar Mochila Urbana",
+      "businessType": "Button",
+      "identifiers": [{ "type": "data-testid", "value": "add-mochila" }],
+      "defaultActionMode": "Input",
+      "defaultValue": "X"
+    },
+    {
+      "name": "Preço Caderno A5",
+      "businessType": "Label",
+      "identifiers": [{ "type": "data-testid", "value": "price-caderno" }],
+      "defaultActionMode": "Verify"
+    }
+  ]
+}

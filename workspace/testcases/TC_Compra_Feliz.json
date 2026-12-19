@@ -1,0 +1,86 @@
+{
+  "name": "TC_Compra_Feliz",
+  "description": "Percorre o fluxo ponta a ponta: login, inclusão no carrinho, checkout, confirmação e logout.",
+  "defaultInstance": {
+    "Email": "ana@loja.local",
+    "Senha": "Senha123",
+    "Nome": "Ana Souza",
+    "NomeEntrega": "Ana Souza",
+    "Endereco": "Rua das Palmeiras, 100"
+  },
+  "folders": {
+    "Precondition": [
+      {
+        "reuse": "RTB_AbrirELogar"
+      }
+    ],
+    "Process": [
+      {
+        "name": "Adicionar Caderno A5",
+        "module": "Catálogo | Lista de produtos",
+        "values": [
+          { "attribute": "Adicionar Caderno A5", "actionMode": "Input", "value": "X" }
+        ]
+      },
+      {
+        "name": "Verificar quantidade no cabeçalho",
+        "module": "Header | Navegação",
+        "values": [
+          { "attribute": "Quantidade no carrinho", "actionMode": "WaitOn", "value": "1" }
+        ]
+      },
+      {
+        "name": "Abrir carrinho",
+        "module": "Header | Navegação",
+        "values": [
+          { "attribute": "Carrinho", "actionMode": "Input", "value": "X" }
+        ]
+      },
+      {
+        "name": "Conferir carrinho",
+        "module": "Carrinho | Resumo",
+        "values": [
+          { "attribute": "Título", "actionMode": "WaitOn", "value": "Carrinho" },
+          { "attribute": "Quantidade Caderno A5", "actionMode": "Verify", "value": "1" },
+          { "attribute": "Total", "actionMode": "Verify", "value": "Total: R$ 24,90" },
+          { "attribute": "Finalizar compra", "actionMode": "Input", "value": "X" }
+        ]
+      },
+      {
+        "name": "Preencher checkout",
+        "module": "Checkout | Entrega",
+        "values": [
+          { "attribute": "Título", "actionMode": "WaitOn", "value": "Checkout" },
+          { "attribute": "Nome", "actionMode": "Input", "value": "{XL[NomeEntrega]}" },
+          { "attribute": "Endereço", "actionMode": "Input", "value": "{XL[Endereco]}" },
+          { "attribute": "Total", "actionMode": "Verify", "value": "Total: R$ 24,90" },
+          { "attribute": "Confirmar pedido", "actionMode": "Input", "value": "X" }
+        ]
+      },
+      {
+        "name": "Confirmar pedido gerado",
+        "module": "Confirmação | Pedido",
+        "values": [
+          { "attribute": "Mensagem", "actionMode": "WaitOn", "value": "Pedido confirmado" },
+          { "attribute": "Número do pedido", "actionMode": "Buffer", "value": "Pedido" },
+          { "attribute": "Número do pedido", "actionMode": "Verify", "value": "{REGEX[^AUR-\\d{6}$]}" },
+          { "attribute": "Cliente", "actionMode": "Verify", "value": "Cliente: Ana Souza" },
+          { "attribute": "Total", "actionMode": "Verify", "value": "Total: R$ 24,90" },
+          { "attribute": "Voltar ao catálogo", "actionMode": "Input", "value": "X" }
+        ]
+      },
+      {
+        "name": "Carrinho zerado após a compra",
+        "module": "Header | Navegação",
+        "values": [
+          { "attribute": "Quantidade no carrinho", "actionMode": "Verify", "value": "0" }
+        ]
+      }
+    ],
+    "Postcondition": [
+      {
+        "reuse": "RTB_Sair"
+      }
+    ]
+  }
+}

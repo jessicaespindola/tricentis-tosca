@@ -1,0 +1,45 @@
+{
+  "name": "TC_Login_DataDriven",
+  "description": "Template de TestCaseDesign: a mesma lógica cobre contas válidas e uma senha inválida.",
+  "testData": "TD_Login",
+  "folders": {
+    "Precondition": [
+      {
+        "name": "Abrir Loja Aurora",
+        "module": "TBox | OpenUrl",
+        "values": [{ "attribute": "Url", "actionMode": "Input", "value": "{CP[BaseUrl]}" }]
+      }
+    ],
+    "Process": [
+      {
+        "name": "Enviar credenciais da instância",
+        "module": "Login | Formulário",
+        "values": [
+          { "attribute": "Email", "actionMode": "Input", "value": "{XL[Email]}" },
+          { "attribute": "Senha", "actionMode": "Input", "value": "{XL[Senha]}" },
+          { "attribute": "Entrar", "actionMode": "Input", "value": "X" }
+        ]
+      }
+    ],
+    "Postcondition": [
+      {
+        "when": { "field": "Resultado", "equals": "sucesso" },
+        "name": "Confirmar login bem-sucedido",
+        "module": "Catálogo | Lista de produtos",
+        "values": [{ "attribute": "Título", "actionMode": "WaitOn", "value": "Catálogo" }]
+      },
+      {
+        "when": { "field": "Resultado", "equals": "sucesso" },
+        "reuse": "RTB_Sair"
+      },
+      {
+        "when": { "field": "Resultado", "equals": "erro" },
+        "name": "Confirmar recusa de login",
+        "module": "Login | Formulário",
+        "values": [
+          { "attribute": "Mensagem de erro", "actionMode": "WaitOn", "value": "E-mail ou senha inválidos." }
+        ]
+      }
+    ]
+  }
+}

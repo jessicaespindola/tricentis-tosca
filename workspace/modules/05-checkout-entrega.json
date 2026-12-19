@@ -1,0 +1,38 @@
+{
+  "name": "Checkout | Entrega",
+  "businessType": "HtmlDocument",
+  "identifiers": [{ "type": "data-testid", "value": "page-checkout" }],
+  "attributes": [
+    {
+      "name": "Título",
+      "businessType": "Label",
+      "identifiers": [{ "type": "data-testid", "value": "checkout-title" }],
+      "defaultActionMode": "Verify"
+    },
+    {
+      "name": "Nome",
+      "businessType": "TextBox",
+      "identifiers": [{ "type": "data-testid", "value": "checkout-nome" }],
+      "defaultActionMode": "Input"
+    },
+    {
+      "name": "Endereço",
+      "businessType": "TextBox",
+      "identifiers": [{ "type": "data-testid", "value": "checkout-endereco" }],
+      "defaultActionMode": "Input"
+    },
+    {
+      "name": "Total",
+      "businessType": "Label",
+      "identifiers": [{ "type": "data-testid", "value": "checkout-total" }],
+      "defaultActionMode": "Verify"
+    },
+    {
+      "name": "Confirmar pedido",
+      "businessType": "Button",
+      "identifiers": [{ "type": "data-testid", "value": "checkout-confirmar" }],
+      "defaultActionMode": "Input",
+      "defaultValue": "X"
+    }
+  ]
+}
